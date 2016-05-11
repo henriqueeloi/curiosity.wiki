@@ -1,4 +1,4 @@
-Welcome to the curiosity wiki!
+Welcome to the curiosity wiki!# 
 
 ## Curiosity - Explorando Marte
 Um conjunto de sondas foi enviado pela NASA à Marte e irá pousar num planalto. Esse planalto, que curiosamente é retangular, deve ser explorado pelas sondas para que suas câmera embutidas consigam ter uma visão completa da área e enviar as imagens de volta para a Terra.
@@ -14,6 +14,7 @@ application/json
 
 ### Incluir novo planeta 
 > POST /planets/Marte HTTP/1.1
+
 Content-Type: application/json
 
 {
