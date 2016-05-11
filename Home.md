@@ -14,6 +14,7 @@ application/json
 
 ### Incluir novo planeta 
 POST /planets/{name} HTTP/1.1  
+Host: localhost:8080  
 Content-Type: application/json
 
 {  
@@ -23,12 +24,15 @@ Content-Type: application/json
    
 ### Retorna todos os planetas
 GET /planets/ HTTP/1.1
+Host: localhost:8080  
 
 ### Retorna um planeta
 [/planets/{name}], methods=[GET]
+Host: localhost:8080  
 
 ### Inclui uma nova sonda em um planeta
 POST /planets/Marte/sondas/sonda1 HTTP/1.1  
+Host: localhost:8080  
 Content-Type: application/json  
 
 {  
@@ -41,12 +45,15 @@ Content-Type: application/json
 
 ### Retorna uma sonda
 GET /sondas/sonda1 HTTP/1.1
+Host: localhost:8080  
 
 ### Exclui uma Sonda
 DELETE /sondas/{name} HTTP/1.1
+Host: localhost:8080  
 
 ### Exclui um planeta
-[/planets/{name}], methods=[DELETE]
+DELETE /planets/{name}
+Host: localhost:8080  
 
 ### Enviar instrucoes
 POST /sondas/sonda1/instructions HTTP/1.1  
